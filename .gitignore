@@ -1,0 +1,20 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.cyclo
+*.su
+*.siz
+
+# Temporary files
+*.tmp
+*.log
+*~
